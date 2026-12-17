@@ -1,0 +1,25 @@
+{
+  "title": "Education Faculty Archive: U.S. Recruitment Notices, 1879–2026",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Walton, Devan",
+      "affiliation": "University at Albany",
+      "orcid": "0009-0009-4905-7976"
+    }
+  ],
+  "description": "<p>A historical collection of 3,067 source-linked U.S. faculty recruitment notices and extracts across 73 observed years from 1879 through 2026. The archive spans education, curriculum and instruction, learning sciences, teacher preparation, educational psychology and related roles. Its four earliest notices concern normal schools. The earliest university notice dates to 1947.</p><p>The deposit includes CSV and JSON Lines data, a searchable reader, a data dictionary and collection notes, annual coverage, 27 annotated passages, and a comparison of publication language in 60 English education notices from 1966–70. Dates have different precision. An advertisement can cover several jobs. Coverage varies by source, discipline and period, and 974 records have field and scope labels. Counts describe the collection and cannot by themselves establish changes in national hiring patterns.</p><p><a href=\"https://devanwaltonai-blip.github.io/education-faculty-archive/\">Explore the archive</a>. Original compiled data, annotations and documentation by Devan Walton are licensed under CC BY 4.0. Third-party notices, extracts and scans retain their existing rights.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "faculty recruitment",
+    "teacher education",
+    "curriculum and instruction",
+    "learning sciences",
+    "higher education",
+    "history of education",
+    "job advertisements"
+  ]
+}
