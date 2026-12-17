@@ -5,134 +5,190 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Education Faculty Archive · U.S. recruitment notices, 1879–2026</title>
 <meta name="description" content="Search 3,067 historical U.S. recruitment notices in education and related fields. Compare publication expectations, read original clippings and download the data.">
-<meta name="theme-color" content="#f9f6ed">
+<meta name="theme-color" content="#14374a">
 <link rel="canonical" href="https://devanwaltonai-blip.github.io/education-faculty-archive/">
-<link rel="icon" href="bookplate.svg" type="image/svg+xml">
-<link rel="preload" href="Newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="Newsreader-Italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="archive.css?ed=2">
-<script src="archive.js?ed=2" defer></script>
+<link rel="icon" href="bookplate.svg?ed=3" type="image/svg+xml">
+<link rel="preload" href="Besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="PinyonScript.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="archive.css?ed=3">
+<script src="archive.js?ed=3" defer></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <defs><filter id="cyanotype" color-interpolation-filters="sRGB">
+  <feColorMatrix type="matrix" values=".20 .68 .105 0 .046  .17 .615 .085 0 .20  .16 .56 .065 0 .30  0 0 0 1 0"/>
+ </filter></defs>
+</svg>
 <a class="skip" href="#browse">Skip to notices</a>
 <header><div class="wrap nav">
- <a class="brand" href="./"><img src="bookplate.svg" alt="" width="52" height="48">Education Faculty Archive</a>
- <button id="menu" class="tool" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><svg class="icon" aria-hidden="true"><use href="icons.svg#menu"/></svg></button>
+ <a class="brand" href="./"><img src="bookplate.svg?ed=3" alt="" width="52" height="48">Education Faculty Archive</a>
+ <button id="menu" class="tool" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#menu"/></svg></button>
  <nav id="navlinks" aria-label="Main">
-  <a href="#gallery">Gallery</a><a href="#browse">Browse notices</a><button data-open="compare">Publication study</button>
+  <a href="#gallery">Gallery</a><a href="#trends">Trends</a><a href="#browse">Browse notices</a><button data-open="compare">Publication study</button>
   <button data-open="definitions">About</button>
-  <button class="outlined" data-open="citation"><svg class="icon" aria-hidden="true"><use href="icons.svg#quote"/></svg> Cite dataset</button>
+  <button class="outlined" data-open="citation"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#quote"/></svg> Cite dataset</button>
  </nav>
 </div></header>
 <main>
 <section class="hero" aria-labelledby="headline">
  <img class="campus" src="campus.jpg" alt="" width="1536" height="768" fetchpriority="high">
  <div class="wrap"><div class="herotext">
-  <p class="kicker">U.S. recruitment notices <span class="diamond"></span> 1879–2026</p>
-  <h1 id="headline">Faculty <em>wanted.</em></h1>
-  <p class="lead">Explore <strong>3,067</strong> job notices in education and related fields. See how schools and universities described the faculty they sought.</p>
+  <p class="kicker"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#flourish"/></svg> U.S. recruitment notices <span>1879–2026</span></p>
+  <h1 id="headline">Faculty <em>Wanted</em></h1>
+  <p class="lead">Explore <strong>3,067</strong> job notices in education and related fields, from teaching methods to the learning sciences.</p>
   <form role="search" id="quick" class="search">
-   <svg class="icon" aria-hidden="true"><use href="icons.svg#lens"/></svg><input id="find" type="search" aria-label="Search all notices" placeholder="Search a phrase, institution, or role" maxlength="240">
+   <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#lens"/></svg><input id="find" type="search" aria-label="Search all notices" placeholder="Search a phrase, institution, or role" maxlength="240">
    <button class="primary">Search</button>
   </form>
   <div class="heroactions">
-   <button id="surprise" disabled><svg class="icon" aria-hidden="true"><use href="icons.svg#dice"/></svg> Surprise me</button>
-   <button data-open="downloads"><svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg> Download data</button>
+   <button id="surprise" disabled><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#dice"/></svg> Surprise me</button>
+   <button data-open="downloads"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg> Download data</button>
   </div>
  </div></div>
 </section>
 <section class="wrap gallery" id="gallery" aria-labelledby="galleryTitle">
  <div class="sectiontop">
-  <h2 id="galleryTitle"><svg class="icon" aria-hidden="true"><use href="icons.svg#papers"/></svg>From the <em>archive</em></h2>
+  <h2 id="galleryTitle"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#papers"/></svg>Original <em>clippings</em></h2>
   <span class="ruler"></span>
-  <div class="pager">
-   <span id="slideNo" role="status"></span>
-   <button id="prev" class="tool round" aria-label="Previous clippings"><svg class="icon" aria-hidden="true"><use href="icons.svg#left"/></svg></button><button id="next" class="tool round" aria-label="Next clippings"><svg class="icon" aria-hidden="true"><use href="icons.svg#right"/></svg></button>
+  <div class="g-controls">
+   <button id="grid" aria-controls="rail" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#grid"/></svg> View all 18</button>
+   <div id="sliders">
+    <button id="prev" aria-label="Previous clipping" title="Previous clipping"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#left"/></svg></button>
+    <button id="cycle" aria-label="Pause slideshow" title="Pause slideshow"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#pause"/></svg></button>
+    <button id="next" aria-label="Next clipping" title="Next clipping"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#right"/></svg></button>
+   </div>
   </div>
  </div>
- <div id="rail" aria-label="Original clippings" role="group"></div>
+ <div id="window"><div id="rail" aria-label="Original clippings" role="group"></div></div>
+ <div id="tracker">
+  <span id="slideNo"></span>
+  <div id="stops" role="group" aria-label="Jump to a clipping"></div>
+ </div>
+</section>
+<section id="trends" aria-labelledby="trendsTitle">
+ <div class="wrap">
+  <div class="sectiontop">
+   <h2 id="trendsTitle"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#chart"/></svg>Across the <em>decades</em></h2>
+   <span class="ruler"></span>
+   <button data-open="chartNotes">How to read the charts</button>
+  </div>
+  <div class="charts">
+   <div>
+    <h3><label for="term">Mentions of</label> <select id="term" disabled>
+     <option>research</option><option>teaching</option><option>publication</option><option>curriculum</option><option>teacher education</option><option>technology</option><option>diversity</option><option>equity</option><option>grant</option>
+    </select></h3>
+    <p id="termNote" aria-live="polite">Share of notices containing the search term</p>
+    <div id="mentions" class="plot" role="group" aria-label="Percentage containing the term by period"></div>
+   </div>
+   <div>
+    <h3>Length of a notice</h3>
+    <p id="lengthNote">Median word count of the available text</p>
+    <div id="lengths" class="plot" role="group" aria-label="Median words by period"></div>
+   </div>
+  </div>
+  <div class="chartfoot">
+   <p><strong>Read the evidence.</strong> Select a bar to see the notices behind it. Longer texts give words more chances to appear. Sources also change across periods.</p>
+   <button id="figures" disabled><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg> Chart data</button>
+  </div>
+ </div>
 </section>
 <section class="wrap" id="browse" aria-labelledby="browseTitle">
  <div class="sectiontop">
-  <h2 id="browseTitle"><svg class="icon" aria-hidden="true"><use href="icons.svg#drawer"/></svg>Browse <em>notices</em></h2>
+  <h2 id="browseTitle"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#drawer"/></svg>Browse <em>notices</em></h2>
   <span class="ruler"></span>
-  <button id="reset">Clear filters</button>
+  <button id="reset"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#reset"/></svg> Clear filters</button>
  </div>
  <div class="catalog">
-  <div class="filters">
-   <label class="query">Search the archive<span class="search"><svg class="icon" aria-hidden="true"><use href="icons.svg#lens"/></svg><input id="q" type="search" maxlength="240" placeholder="Phrase, institution, role or ID"></span></label>
-   <button id="refine" aria-controls="from to field source extra" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="icons.svg#filters"/></svg><span>Filter notices</span></button>
-   <label>From<select id="from"></select></label>
-   <label>Through<select id="to"></select></label>
-   <label>Source<select id="source"><option value="">All sources</option></select></label>
-   <label>Field<select id="field"><option value="">All fields</option></select></label>
+  <div class="lookup">
+   <label class="search"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#lens"/></svg><input id="q" type="search" maxlength="240" aria-label="Search the archive" placeholder="Phrase, institution, role or ID"></label>
+   <button id="refine" aria-controls="facets" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#filters"/></svg><span>Hide filters</span><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#down"/></svg></button>
   </div>
-  <div class="options" id="extra">
-   <label>Scope <select id="scope"><option value="">All notices</option><option>Focus</option><option>Option</option><option>Allied</option><option value="uncoded">Unclassified</option></select></label>
-   <label><input type="checkbox" id="single"> Exclude known bundles</label>
-   <label><input type="checkbox" id="long"> 100+ words</label>
-   <button data-open="definitions">About these filters</button>
+  <div id="facets">
+   <div class="filters">
+    <fieldset class="years">
+     <legend>Years</legend>
+     <div><select id="from" aria-label="From"></select><span>to</span><select id="to" aria-label="Through"></select></div>
+    </fieldset>
+    <label>Source<select id="source"><option value="">All sources</option></select></label>
+    <label>Field<select id="field"><option value="">All fields</option></select></label>
+    <label>Scope<select id="scope"><option value="">All scopes</option><option>Focus</option><option>Option</option><option>Allied</option><option value="uncoded">Unclassified</option></select></label>
+   </div>
+   <div class="options">
+    <label><input type="checkbox" id="textOnly"> Search notice text only</label>
+    <label><input type="checkbox" id="single"> Exclude known bundles</label>
+    <label><input type="checkbox" id="long"> 100+ words</label>
+    <button data-open="definitions">Filter guide</button>
+   </div>
   </div>
-  <details class="coverage"><summary><svg class="icon" aria-hidden="true"><use href="icons.svg#chart"/></svg> Coverage by decade <span>73 years represented</span></summary>
+  <div id="choices" aria-label="Active filters" role="group" hidden></div>
+  <details class="coverage"><summary><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#chart"/></svg> Coverage by decade <span>73 years represented</span></summary>
    <p>Select a decade to browse its notices. Counts show what was recovered. Gaps reflect source availability and sampling. The four earliest notices concern normal schools. The earliest university notice dates from 1947. <a href="coverage.csv" download>Download annual counts</a></p><div id="bars"></div>
   </details>
  </div>
  <div class="resultsbar"><strong id="count" role="status" tabindex="-1">Loading notices…</strong>
-  <div><label>Sort <select id="sort"><option value="old">Oldest first</option><option value="new">Newest first</option><option value="az">Institution A–Z</option></select></label><button id="save" disabled><svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg> Export results</button></div>
+  <div><label>Sort <select id="sort"><option value="old">Oldest first</option><option value="new">Newest first</option><option value="az">Institution A–Z</option></select></label><button id="save" disabled><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg> Export results</button></div>
  </div>
  <noscript>Enable JavaScript to browse notices or <a href="notices.csv">download the CSV</a>.</noscript>
  <div id="list"></div>
- <div id="paging" hidden><button id="back"><svg class="icon" aria-hidden="true"><use href="icons.svg#left"/></svg> Previous</button><span id="page"></span><button id="forward">Next <svg class="icon" aria-hidden="true"><use href="icons.svg#right"/></svg></button></div>
+ <div id="paging" hidden><button id="back"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#left"/></svg> Previous</button><span id="page"></span><button id="forward">Next <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#right"/></svg></button></div>
 </section>
 </main>
 <footer><div class="wrap">
- <div><a class="brand" href="./"><img src="bookplate.svg" width="44" height="40" alt="">Education Faculty Archive</a>
+ <div><a class="brand" href="./"><img src="bookplate.svg?ed=3" width="44" height="40" alt="">Education Faculty Archive</a>
  <p>Devan Walton · University at Albany · <a href="https://doi.org/10.5281/zenodo.25311865">Zenodo v1.0.0</a></p></div>
  <div class="footlinks"><a href="https://github.com/devanwaltonai-blip/education-faculty-archive">GitHub</a><a href="https://github.com/devanwaltonai-blip/education-faculty-archive/blob/main/METHODS.md">Methods</a><a href="https://github.com/devanwaltonai-blip/education-faculty-archive/blob/main/LICENSE.md">Rights</a><button data-open="downloads">Data files</button><button data-open="citation">Cite dataset</button></div>
  <p class="credit">The campus is an imagined scene created with Midjourney in 2026. Gallery images are scans from the cited publications. <a href="FONT-LICENSES.txt">Font licenses</a></p>
 </div></footer>
 <dialog id="notice" aria-labelledby="recordTitle">
  <div class="readernav"><div class="pager">
-  <button class="tool" id="older" aria-label="Previous notice"><svg class="icon" aria-hidden="true"><use href="icons.svg#left"/></svg></button><span id="position" aria-live="polite"></span><button class="tool" id="newer" aria-label="Next notice"><svg class="icon" aria-hidden="true"><use href="icons.svg#right"/></svg></button></div>
-  <button id="again" aria-label="Surprise me"><svg class="icon" aria-hidden="true"><use href="icons.svg#dice"/></svg> Surprise me</button>
-  <form method="dialog"><button aria-label="Close record" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg#close"/></svg></button></form>
+  <button class="tool" id="older" aria-label="Previous notice"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#left"/></svg></button><span id="position" aria-live="polite"></span><button class="tool" id="newer" aria-label="Next notice"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#right"/></svg></button></div>
+  <button id="again" aria-label="Surprise me"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#dice"/></svg> Surprise me</button>
+  <form method="dialog"><button aria-label="Close record" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#close"/></svg></button></form>
  </div>
  <article id="record"></article>
 </dialog>
 <dialog id="zoom" aria-label="Enlarged scan">
  <div class="readernav"><b id="zoomTitle"></b><a id="fullscan" target="_blank" rel="noopener">Open image</a>
-  <form method="dialog"><button aria-label="Close enlarged scan" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg#close"/></svg></button></form></div>
+  <form method="dialog"><button aria-label="Close enlarged scan" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#close"/></svg></button></form></div>
  <div tabindex="0" id="canvas"><img id="large" alt=""></div>
 </dialog>
-<dialog id="downloads" aria-labelledby="filesTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg#close"/></svg></button></form>
+<dialog id="chartNotes" aria-labelledby="chartTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#close"/></svg></button></form>
+ <p class="kicker">Research guide</p><h2 id="chartTitle">Reading the <em>charts</em></h2>
+ <p>Both charts use the full collection, independent of catalog filters. The first group combines 22 notices from 1879 through 1959. Coverage ends in 2026. Periods without records do not contribute observations.</p>
+ <p><b>Mentions</b> count each notice once if the selected letters appear together anywhere in its text, ignoring case and extra spaces. “Research” includes “researcher.” Abbreviations such as “pub.” do not match “publication.” The percentage uses every notice in that period as the denominator.</p>
+ <p><b>Length</b> measures the median number of words in the available text, splitting at whitespace. Select a length bar for the whole period or a mentions bar for matching records only. Download chart data for exact counts.</p>
+ <p>The archive shifts from short vacancy lists toward longer announcements. Of the 1,042 notices from the 1990s, 609 come from AERA. Ohio State supplies 247 of 345 in the 2020s. Differences may reflect these sources, partial extracts and uneven sampling. A mention alone cannot establish a hiring requirement or an institution’s beliefs.</p>
+ <a href="https://github.com/devanwaltonai-blip/education-faculty-archive/blob/main/METHODS.md">Read the collection methods</a>
+</dialog>
+<dialog id="downloads" aria-labelledby="filesTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#close"/></svg></button></form>
  <p class="kicker">Dataset · Version 1.0.0</p><h2 id="filesTitle">Download <em>data</em></h2>
  <div class="files">
-  <a href="notices.csv" download>All 3,067 notices <span>CSV <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></span></a>
-  <a href="notices.jsonl" download>All 3,067 notices <span>JSON Lines <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></span></a>
-  <a href="passages.csv" download>27 annotated passages <span>CSV <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></span></a>
-  <a href="publication.csv" download>Publication study <span>CSV <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></span></a>
-  <a href="coverage.csv" download>Annual coverage <span>CSV <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></span></a>
+  <a href="notices.csv" download>All 3,067 notices <span>CSV <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg></span></a>
+  <a href="notices.jsonl" download>All 3,067 notices <span>JSON Lines <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg></span></a>
+  <a href="passages.csv" download>27 annotated passages <span>CSV <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg></span></a>
+  <a href="publication.csv" download>Publication study <span>CSV <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg></span></a>
+  <a href="coverage.csv" download>Annual coverage <span>CSV <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg></span></a>
  </div>
  <p>Import dates and identifiers as text. Use the record ID to join tables. See the <a href="https://github.com/devanwaltonai-blip/education-faculty-archive/blob/main/METHODS.md">methods and data dictionary</a> before comparing periods.</p>
 </dialog>
-<dialog id="definitions" aria-labelledby="helpTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg#close"/></svg></button></form>
+<dialog id="definitions" aria-labelledby="helpTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#close"/></svg></button></form>
 <p class="kicker">Research guide</p><h2 id="helpTitle">Reading the <em>records</em></h2>
 <p>This collection brings together U.S. recruitment notices and extracts in education and related fields across 73 observed years. The mix of sources changes over time.</p>
-<p>The gallery pairs 12 scans from 1879–1986 with their catalog records. Open a scan to enlarge it and use the left and right arrow keys to turn the pages. Some clippings include adjacent listings. The campus illustration is an imagined scene created with Midjourney in 2026.</p>
+<p>The gallery pairs 18 scans from 1879–1987 with their catalog records. Pause the slideshow or choose “View all” to see the entire gallery. Open a record and use the left and right arrow keys to turn the pages. Some clippings include adjacent listings. The campus illustration is an imagined scene created with Midjourney in 2026.</p>
 <p>Search looks for a continuous phrase across the text, institution, role and record ID. Dates can represent issue, posting, message or capture dates.</p>
 <p><b>Focus</b> covers an education post or explicit education duty. <b>Option</b> means education is among several possible specialties or preferences. <b>Allied</b> includes related roles such as clinical training and instructional resources.</p>
 <p>Field and scope codes are available for 974 records. The other 2,093 are unclassified. A field filter limits results to coded records. A bundle is a notice with multiple identified openings. The length filter counts words in the available extract.</p>
 <p>One notice can describe several roles. Check the source before quoting. Some historical hiring language is discriminatory. The archive does not classify a candidate’s or institution’s beliefs.</p>
 <a href="https://github.com/devanwaltonai-blip/education-faculty-archive/blob/main/METHODS.md">Read the full methods and data dictionary</a></dialog>
-<dialog id="compare" aria-labelledby="compTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg#close"/></svg></button></form>
+<dialog id="compare" aria-labelledby="compTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#close"/></svg></button></form>
 <p class="kicker">English education &nbsp; / &nbsp; 1966–1970</p><h2 id="compTitle">Was publication <em>required?</em></h2>
 <p>In 60 English education notices from Modern Language Association lists, a preference for publication appeared far more often than an explicit requirement.</p>
 <div class="study"><div><span>Desired</span><i style="width:63.33%"></i><b>38</b></div><div><span>Required</span><i style="width:6.67%"></i><b>4</b></div><div><span>Neither phrase</span><i style="width:30%"></i><b>18</b></div></div>
 <p>One requirement applied only to associate professors. A missing phrase leaves the expectation unknown. These figures describe a particular source and format, with only three observations for 1967.</p>
-<div class="actions"><button id="pilot" class="primary" disabled>Browse these 60</button><a href="publication.csv" download>Download comparison <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></a></div></dialog>
-<dialog id="citation" aria-labelledby="citeTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg#close"/></svg></button></form>
+<div class="actions"><button id="pilot" class="primary" disabled>Browse these 60</button><a href="publication.csv" download>Download comparison <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg></a></div></dialog>
+<dialog id="citation" aria-labelledby="citeTitle"><form method="dialog"><button aria-label="Close" class="tool"><svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#close"/></svg></button></form>
 <p class="kicker">Dataset &nbsp; / &nbsp; Version 1.0.0</p><h2 id="citeTitle">Cite the <em>archive</em></h2>
 <p id="ref">Walton, D. (2026). <em>Education Faculty Archive: U.S. Recruitment Notices, 1879–2026</em> (Version 1.0.0) [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25311865">https://doi.org/10.5281/zenodo.25311865</a></p>
-<div class="actions"><button class="primary" id="copy">Copy citation</button><a href="citation.bib" download>BibTeX <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></a><a href="CITATION.cff" download>CFF <svg class="icon" aria-hidden="true"><use href="icons.svg#download"/></svg></a></div>
+<div class="actions"><button class="primary" id="copy">Copy citation</button><a href="citation.bib" download>BibTeX <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg></a><a href="CITATION.cff" download>CFF <svg class="icon" aria-hidden="true"><use href="icons.svg?ed=3#download"/></svg></a></div>
 <p>For specific examples, include the record ID and cite the original notice. The compilation, annotations and documentation are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Original advertisements, excerpts and scans retain their existing rights.</p></dialog>
 </body></html>
