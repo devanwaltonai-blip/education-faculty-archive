@@ -1,5 +1,7 @@
 # Education Faculty Archive
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25311865.svg)](https://doi.org/10.5281/zenodo.25311865) &nbsp; [Zenodo dataset](https://zenodo.org/records/25311865) · [Version 1.0.0 release](https://github.com/devanwaltonai-blip/education-faculty-archive/releases/tag/v1.0.0) · [Rights and attribution](LICENSE.md)
+
 **[Search the archive](https://devanwaltonai-blip.github.io/education-faculty-archive/)** · [Download CSV](https://devanwaltonai-blip.github.io/education-faculty-archive/notices.csv) · [JSON Lines](https://devanwaltonai-blip.github.io/education-faculty-archive/notices.jsonl) · [Methods and fields](METHODS.md) · [BibTeX](citation.bib)
 
 How have U.S. colleges described the work of preparing teachers, researching learning and teaching in schools? This collection brings together **3,067 recruitment notices and extracts** across 73 observed years from 1879 through 2026. It covers education, curriculum and instruction, educational psychology, learning sciences and related roles. The collection was compiled by [Devan Walton](https://orcid.org/0009-0009-4905-7976), University at Albany.
@@ -32,6 +34,6 @@ The four earliest records are normal school advertisements. The earliest univers
 
 ## Cite this dataset
 
-Walton, D. (2026). *Education Faculty Archive: U.S. Recruitment Notices, 1879–2026* (Version 1.0.0) [Data set]. GitHub. https://github.com/devanwaltonai-blip/education-faculty-archive
+Walton, D. (2026). *Education Faculty Archive: U.S. Recruitment Notices, 1879–2026* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25311865
 
-For close readings, also cite the record ID, issue or message date and original source. Text and scans from third parties retain their existing rights. [Report a correction](https://github.com/devanwaltonai-blip/education-faculty-archive/issues) with the record ID and source page. Please keep personal contact information out of reports.
+For close readings, also cite the record ID, issue or message date and original source. The original compilation, metadata, annotations and documentation are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Text and scans from third parties retain their existing rights. [Report a correction](https://github.com/devanwaltonai-blip/education-faculty-archive/issues) with the record ID and source page. Please keep personal contact information out of reports.

@@ -8,7 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0009-4905-7976"
     affiliation: "University at Albany"
 version: "1.0.0"
-date-released: 2026-12-16
+date-released: 2026-12-17
+doi: "10.5281/zenodo.25311865"
 repository: "https://github.com/devanwaltonai-blip/education-faculty-archive"
 url: "https://devanwaltonai-blip.github.io/education-faculty-archive/"
 abstract: "A source-linked historical collection of 3,067 notices and extracts concerning U.S. education faculty recruitment and related teaching, research and professional roles. Coverage is intermittent and the sources vary over time."
